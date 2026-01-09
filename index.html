@@ -3,9 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
-    
+    <main class="form_container">
+        <div class="form_header">
+            <h1 class="form_title">
+           Cadastre-se
+            </h1>
+        </div>
+        <form action="" id="form">
+            <div class="imput_container">
+                <div class="input_box">
+                    <label 
+                    for="name"
+                    class="form_-label">
+               Nome completo
+                    </label>
+                    <div class="input-field">
+                        <input type="text"
+                        name="name"
+                        id="name"
+                        class="form-control"
+                        placeholder="Nome completo">
+                     </div>
+                   
+                    <div class="input_box">
+                    <label 
+                    for="email"
+                    class="form_-label">
+                     E-mail
+                    </label>
+                    <div class="input-field">
+                        <input type="email"
+                        name="email"
+                        id="email"
+                        class="form-control"
+                        placeholder="exemplo@email.com"
+                        >
+                     </div>
+
+                     <div class="input_box">
+                    <label 
+                    for="password"
+                    class="form_-label">
+                    Senha
+                    </label>
+                    <div class="input-field">
+                        <input type="password"
+                        name="password"
+                        id="password"
+                        class="form-control"
+                        placeholder="*********"
+                        >
+                     </div>
+                     <button type="submit" class="btn-default">Criar conta</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+            <p id="mensagemErro"></p>
+        </form> 
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>
